@@ -1,0 +1,1 @@
+from .home_assistant_config import HomeAssistantConfig
